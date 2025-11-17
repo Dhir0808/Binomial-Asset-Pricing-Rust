@@ -1,0 +1,10 @@
+[package]
+name = "quant-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+quant-lib = { path = "../quant-lib" }
+clap = { version = "4.5", features = ["derive"] }
+serde_json.workspace = true
