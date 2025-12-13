@@ -384,23 +384,6 @@ The binomial model discretizes time into N steps. At each step, the stock can mo
 
 ---
 
-## 🏆 Resume Highlights
-
-You can truthfully say:
-
-> "Built a full-stack quantitative finance application in Rust featuring a binomial option pricing engine with web dashboard. Implemented Greeks calculation via finite differences, interactive tree visualization, and convergence analysis. Designed REST API with Axum and compiled frontend to WebAssembly using Leptos."
-
-**Key technical accomplishments:**
-
-- Implemented CRR binomial model from scratch
-- Calculated all major Greeks using finite difference methods
-- Built type-safe REST API with comprehensive error handling
-- Created responsive WASM frontend with real-time calculations
-- Achieved >95% test coverage with unit and integration tests
-- Structured as professional Cargo workspace with 4 crates
-
----
-
 ## 📚 Project Structure
 
 ```
